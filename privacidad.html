@@ -20,7 +20,7 @@
 <body>
 <main>
   <h1>Política de privacidad</h1>
-  <p class="fecha">Libro Casa Bolívar · Última actualización: 9 de octubre de 2026</p>
+  <p class="fecha">Libro Casa Bolívar · Última actualización: 2 de diciembre de 2026</p>
 
   <h2>Qué es</h2>
   <p>Libro Casa Bolívar es una aplicación privada para llevar las cuentas de una casa familiar. Solo entran las personas que la familia autorizó.</p>
@@ -28,20 +28,62 @@
   <h2>Qué datos usa</h2>
   <ul>
     <li><strong>Para entrar:</strong> tu correo y tu nombre, que llegan al iniciar sesión con Google o con un código enviado a tu correo. Se usan solo para saber quién eres y qué puedes hacer en la aplicación. No se pide acceso a tu Gmail, a tus contactos ni a tus archivos.</li>
-    <li><strong>Las cuentas de la casa:</strong> los ingresos, los gastos y sus comprobantes (fotos o PDF) que registra la administradora, y el historial de cambios.</li>
+    <li><strong>Las cuentas de la casa:</strong> los ingresos, los gastos y sus comprobantes (fotos o PDF) que registran la administradora de la casa o el administrador de la aplicación, y el historial de cambios.</li>
   </ul>
+
+  <h2>Lectura de comprobantes</h2>
+  <p><strong>En corto:</strong> cuando se pide leer un comprobante, la aplicación lo envía a la empresa Anthropic, junto con los nombres de sus listas (categorías, pisos y personas). La aplicación pide borrar el archivo al terminar, y vence en una hora, aunque Anthropic puede conservarlo después un tiempo que no precisa. Lo que se envía en cada lectura, también el contenido del comprobante, puede quedar en Anthropic hasta 30 días, y más tiempo en las excepciones de abajo. Según Anthropic, no lo usa para entrenar sus programas. Aparte, el administrador hace de vez en cuando pruebas con un grupo de comprobantes (ver «Pruebas de la lectura»).</p>
+  <p>Al registrar un ingreso o un gasto, quien registra las cuentas (hoy, la administradora de la casa o el administrador de la aplicación) puede tocar «Leer el soporte» (en la aplicación, el comprobante se llama «soporte»). La aplicación propone entonces los datos del movimiento: el valor, la fecha, la categoría, el piso o la persona, y el concepto. La propuesta queda como borrador en el teléfono o el computador hasta guardarla o tocar «Empezar de nuevo», y nada queda en las cuentas sin que la persona lo confirme.</p>
+  <p>La lectura la hace un programa de inteligencia artificial (Claude) de Anthropic. Normalmente ninguna persona la ve. Sus sistemas automáticos de seguridad sí la revisan. Según su documentación, su personal ve el contenido solo para revisiones de seguridad (por ejemplo, si esos sistemas marcan un posible uso indebido) o para investigar un incidente; lo describe para las lecturas, no para los archivos guardados. No dice desde qué país trabaja quien la revisa.</p>
+  <ul>
+    <li><strong>Cuándo se envía:</strong> solo cuando se toca «Leer el soporte» (o «Volver a intentar», si la lectura falló). Se envía ese comprobante y ningún otro. A veces la aplicación le pide a Anthropic leerlo otra vez: con otro de sus programas, si los valores del comprobante no cuadran, o con el mismo, si hubo una falla pasajera. Siempre es el mismo comprobante, y cada vez se guarda como dice «La lectura». La aplicación nunca lo envía por su cuenta.</li>
+    <li><strong>Qué se envía:</strong>
+      <ul>
+        <li>El archivo del comprobante. Puede tener nombres, números de documento o de cuenta, teléfonos o direcciones, también de personas que no usan la aplicación.</li>
+        <li>Una foto puede llevar guardados datos que no se ven, como el lugar y la hora en que se tomó. Las fotos grandes casi siempre se achican antes de enviarlas, y con eso pierden esos datos. Las fotos pequeñas van como están, con esos datos, y los PDF también (un PDF puede llevar, por ejemplo, el nombre de quien lo hizo).</li>
+        <li>Los nombres de las listas de la aplicación: las categorías y subcategorías, los pisos de la casa y las personas que reciben ayudas o le prestaron dinero a la casa.</li>
+        <li>La fecha del día, con la hora de Colombia, y si es un ingreso o un gasto.</li>
+      </ul>
+      No se envían otros movimientos ni el historial, ni el nombre o el correo de quien lee, ni el nombre del archivo. La categoría que la aplicación sugiere a partir del concepto tampoco se le pide a Anthropic.</li>
+    <li><strong>Dónde:</strong> el programa lo lee en Estados Unidos. Dónde guarda el archivo mientras lo lee no se sabe con certeza: su documentación dice que lo que guarda para la cuenta de la aplicación en Anthropic queda en Estados Unidos, pero no lo dice expresamente de estos archivos. Tampoco lo dice expresamente de lo que conserva de cada lectura.</li>
+    <li><strong>El archivo:</strong> queda guardado en Anthropic durante la lectura.
+      <ul>
+        <li>La aplicación pide borrarlo al terminar, también si la persona cancela la lectura, porque el archivo pudo haber llegado.</li>
+        <li>Si no se puede borrar enseguida, o la aplicación no alcanzó a saber qué archivo quedó, puede volver a intentarlo más tarde. En todo caso, el archivo vence al cabo de una hora.</li>
+        <li>Según Anthropic, un archivo borrado ya no se puede usar poco después, y se elimina según su política de retención, que no da un plazo para estos archivos.</li>
+        <li>Del contenido de un archivo vencido, Anthropic dice que puede conservarse un tiempo limitado para revisiones de seguridad, también sin plazo.</li>
+      </ul>
+      Por eso esta política no promete que se borre de inmediato.</li>
+    <li><strong>La lectura:</strong> lo que Anthropic recibe y responde en cada lectura puede quedar guardado aunque el archivo se borre antes. Eso incluye el contenido del comprobante. Según su política para las empresas que usan su servicio, lo borra en un plazo de 30 días. Las excepciones son, entre otras:
+      <ul>
+        <li>si la ley le exige conservarlo más tiempo;</li>
+        <li>si sus sistemas marcan un posible uso indebido: puede guardar lo enviado y la respuesta hasta 2 años, y su evaluación de seguridad hasta 7 años;</li>
+        <li>si el contrato lo permite, puede conservar más tiempo una versión anónima.</li>
+      </ul>
+      Además, según Anthropic, los nombres de las listas quedan guardados aparte, sin las protecciones especiales que Anthropic da al resto del contenido, hasta 24 horas después de la última lectura; si se lee a diario, siguen ahí.</li>
+    <li><strong>Entrenamiento:</strong> según Anthropic, no usa lo que se le envía para entrenar sus programas, salvo que la cuenta en Anthropic le dé permiso o le envíe comentarios o reportes de errores. La cuenta en Anthropic que usan la aplicación y las pruebas no le ha dado ese permiso, y nadie le envía comentarios sobre estas lecturas.</li>
+    <li><strong>Pruebas de la lectura:</strong> aparte de la aplicación, de vez en cuando el administrador envía a Anthropic, desde su computador, un grupo de comprobantes de la casa para medir qué tan bien se leen.
+      <ul>
+        <li>Van con una copia de las listas, también se leen en Estados Unidos y siguen los mismos plazos de Anthropic.</li>
+        <li>Las fotos y los PDF van como el administrador los prepara, y pueden llevar los datos que no se ven.</li>
+        <li>Se pide borrar cada archivo al terminar de leerlo y, si eso no se puede, vence al cabo de una hora (aquí no se vuelve a intentar después).</li>
+        <li>Esos comprobantes quedan en el computador del administrador y en una carpeta privada de su Google Drive, aparte de la carpeta de la aplicación. Lo que se leyó de ellos queda en su computador (y en Anthropic, con los plazos de arriba). Se guardan, sin un plazo fijo, para repetir las pruebas cuando cambie la lectura. Quien quiera que se quite un comprobante suyo puede pedírselo al administrador.</li>
+      </ul>
+    </li>
+  </ul>
+  <p>El detalle está en estas páginas de Anthropic (en inglés): su <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data" hreflang="en">política de retención</a>, su <a href="https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training" hreflang="en">política de entrenamiento</a>, la <a href="https://platform.claude.com/docs/en/build-with-claude/files" hreflang="en">guía de su servicio de archivos</a>, la de <a href="https://platform.claude.com/docs/en/manage-claude/data-residency" hreflang="en">dónde guarda los datos</a>, la de <a href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs" hreflang="en">las respuestas con formato fijo</a> (dice lo de las 24 horas), la de <a href="https://platform.claude.com/docs/en/manage-claude/api-and-data-retention" hreflang="en">qué guarda de su servicio</a> (dice que esos nombres no tienen las mismas protecciones) y la de <a href="https://platform.claude.com/docs/en/manage-claude/access-transparency" hreflang="en">quién puede ver los datos</a>.</p>
 
   <h2>Google Drive</h2>
   <p>Los comprobantes, los informes y los respaldos se guardan en el Google Drive del administrador de la aplicación. La aplicación usa el permiso <code>drive.file</code>, que solo le deja ver los archivos que ella misma creó; no puede ver ningún otro archivo de ese Drive. Quienes entran con Google no le dan acceso a su propio Drive.</p>
 
   <h2>Con quién se comparte</h2>
-  <p>Con nadie fuera de las personas autorizadas. Los datos no se venden ni se usan para publicidad. La aplicación funciona sobre dos proveedores: Cloudflare, que la aloja, guarda la base de datos y controla quién entra; y Google, que permite iniciar sesión y guarda los archivos.</p>
+  <p>Solo con las personas autorizadas y con los proveedores que hacen funcionar la aplicación. Los datos no se venden ni se usan para publicidad. Los proveedores son tres: Cloudflare, que la aloja, guarda la base de datos y controla quién entra; Google, que permite iniciar sesión y guarda los archivos; y Anthropic, que lee los comprobantes cuando alguien lo pide y en las pruebas de la lectura (ver «Lectura de comprobantes»).</p>
 
   <h2>Uso de los datos de Google</h2>
   <p>El uso y la transferencia de la información recibida de las API de Google cumplen la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos del usuario de los servicios de API de Google</a>, incluidos los requisitos de uso limitado.</p>
 
   <h2>Cuánto tiempo se guardan</h2>
-  <p>Mientras la familia use la aplicación. Los registros contables no se borran, para que siempre haya un historial que se pueda revisar. Si dejas de tener acceso, tu usuario se desactiva y ya no puedes entrar.</p>
+  <p>Mientras la familia use la aplicación. Los registros contables no se borran, para que siempre haya un historial que se pueda revisar. Lo que se envía a Anthropic para leer un comprobante, y los comprobantes de las pruebas de la lectura, siguen lo que dice «Lectura de comprobantes». Si dejas de tener acceso, tu usuario se desactiva y ya no puedes entrar.</p>
 
   <h2>Preguntas</h2>
   <p>Para preguntar por tus datos, pedir una corrección o pedir que te quiten el acceso, escríbele al administrador de la aplicación. Su correo aparece en la pantalla de Google al iniciar sesión.</p>
